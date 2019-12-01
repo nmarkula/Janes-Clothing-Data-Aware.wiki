@@ -1,0 +1,1 @@
+The function of this program is to allow a user to access a database and add customer and product details to the database.
